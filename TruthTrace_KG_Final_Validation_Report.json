@@ -1,0 +1,55 @@
+{
+    "Connectivity": {
+        "total_nodes": 16647,
+        "total_edges": 35809,
+        "duplicate_node_ids": 0,
+        "missing_edge_endpoints": 0,
+        "isolated_nodes": 0,
+        "weakly_connected_components": 6
+    },
+    "Similarity": {
+        "total_similarity_relationships": 728,
+        "quality_screening": {
+            "Potential Similarity - Review": 591,
+            "High Lexical Similarity - Review": 137
+        }
+    },
+    "Entity_Extraction": {
+        "total_entity_candidates": 9466,
+        "quality_screening": {
+            "Candidate - Human Review": 9457,
+            "Possible Generic Term": 9
+        }
+    },
+    "Temporal_Validation": {
+        "total_date_mentions": 5083,
+        "quality_screening": {
+            "Valid Date Mention - Role Unclassified": 4680,
+            "Date Parsing Failed": 403
+        }
+    },
+    "Claim_Relationships": {
+        "canonical_claims": 1403,
+        "claim_relationships": 1403,
+        "valid_relationships": 1403,
+        "invalid_relationships": 0
+    },
+    "Feature_Validation": {
+        "duplicate_record_ids": 0,
+        "records_with_missing_features": 0
+    },
+    "Node_Types": {
+        "EntityCandidate": 9466,
+        "DateMention": 5083,
+        "CanonicalClaim": 1403,
+        "Article": 685,
+        "Source": 10
+    },
+    "Edge_Types": {
+        "MENTIONS_ENTITY": 27910,
+        "MENTIONS_DATE": 5083,
+        "CONTAINS_CLAIM": 1403,
+        "LEXICALLY_SIMILAR_TO": 728,
+        "BELONGS_TO_SOURCE": 685
+    }
+}

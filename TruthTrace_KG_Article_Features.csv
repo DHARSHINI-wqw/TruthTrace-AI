@@ -1,0 +1,686 @@
+﻿record_id,source,language,kg_claim_count,kg_unique_claim_count,kg_date_mention_count,kg_node_degree,kg_source_connected,kg_features_status
+TT000001,ABP Tamil,Tamil,8,8,0,9,1,Preliminary
+TT000012,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000023,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000034,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000045,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000056,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000067,ABP Tamil,Tamil,2,2,0,3,1,Preliminary
+TT000078,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000089,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000100,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000112,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000123,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000134,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000145,ABP Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000147,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000155,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000156,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000157,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000158,NewsMeter Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000159,NewsMeter Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000160,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000161,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000162,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000163,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000164,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000165,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000166,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000167,ABP Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000168,NewsMeter Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000169,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000170,NewsMeter Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000171,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000172,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000173,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000174,NewsMeter Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000175,NewsMeter Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000176,NewsMeter Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000177,NewsMeter Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000178,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000179,NewsMeter Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000180,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000181,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000182,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000183,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000184,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000185,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000186,NewsMeter Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000187,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000188,NewsMeter Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000189,ABP Tamil,Tamil,0,0,2,3,1,Preliminary
+TT000190,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000191,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000192,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000193,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000194,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000195,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000196,NewsMeter Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000197,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000198,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000199,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000200,ABP Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000201,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000202,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000203,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000204,NewsMeter Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000205,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000206,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000207,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000208,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000209,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000210,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000211,ABP Tamil,Tamil,2,2,0,3,1,Preliminary
+TT000212,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000213,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000214,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000215,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000216,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000217,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000218,NewsMeter Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000219,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000220,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000221,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000222,ABP Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000223,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000224,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000225,NewsMeter Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000226,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000227,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000228,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000229,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000230,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000231,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000232,NewsMeter Tamil,Tamil,2,2,0,3,1,Preliminary
+TT000233,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000234,ABP Tamil,Tamil,0,0,2,3,1,Preliminary
+TT000235,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000236,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000237,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000238,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000239,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000240,NewsMeter Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000241,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000242,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000243,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000244,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000245,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000246,NewsMeter Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000247,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000248,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000249,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000250,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000251,NewsMeter Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000252,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000253,NewsMeter Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000254,NewsMeter Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000255,NewsMeter Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000256,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000258,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000259,OneIndia Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000260,OneIndia Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000261,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000262,OneIndia Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000263,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000264,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000265,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000266,OneIndia Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000267,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000268,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000269,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000270,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000271,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000272,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000273,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000274,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000275,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000276,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000277,OneIndia Tamil,Tamil,5,5,2,8,1,Preliminary
+TT000278,ABP Tamil,Tamil,2,2,0,3,1,Preliminary
+TT000279,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000280,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000281,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000282,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000283,OneIndia Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000284,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000285,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000286,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000287,OneIndia Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000288,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000289,ABP Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000290,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000291,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000292,OneIndia Tamil,Tamil,3,3,2,6,1,Preliminary
+TT000293,OneIndia Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000294,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000295,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000296,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000297,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000298,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000299,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000300,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000301,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000302,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000303,OneIndia Tamil,Tamil,5,5,1,7,1,Preliminary
+TT000304,OneIndia Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000305,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000306,OneIndia Tamil,Tamil,1,1,2,4,1,Preliminary
+TT000307,OneIndia Tamil,Tamil,4,4,1,6,1,Preliminary
+TT000308,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000309,OneIndia Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000310,OneIndia Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000311,ABP Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000312,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000313,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000314,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000315,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000316,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000317,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000318,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000319,OneIndia Tamil,Tamil,4,4,2,7,1,Preliminary
+TT000320,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000321,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000322,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000323,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000324,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000325,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000326,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000327,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000328,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000329,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000330,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000331,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000332,OneIndia Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000333,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000334,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000335,OneIndia Tamil,Tamil,9,9,1,11,1,Preliminary
+TT000336,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000337,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000338,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000339,OneIndia Tamil,Tamil,6,6,1,8,1,Preliminary
+TT000340,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000341,OneIndia Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000342,OneIndia Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000343,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000344,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000345,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000346,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000347,OneIndia Tamil,Tamil,4,4,1,6,1,Preliminary
+TT000348,OneIndia Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000349,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000350,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000351,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000352,OneIndia Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000353,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000354,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000355,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000356,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000357,OneIndia Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000358,OneIndia Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000359,OneIndia Tamil,Tamil,1,1,1,3,1,Preliminary
+TT000367,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000369,Vishva News Tamil,Tamil,10,10,0,11,1,Preliminary
+TT000370,Vishva News Tamil,Tamil,7,7,0,8,1,Preliminary
+TT000371,Vishva News Tamil,Tamil,7,7,1,9,1,Preliminary
+TT000372,Vishva News Tamil,Tamil,7,7,0,8,1,Preliminary
+TT000373,Vishva News Tamil,Tamil,3,3,0,4,1,Preliminary
+TT000374,Vishva News Tamil,Tamil,6,6,1,8,1,Preliminary
+TT000375,Vishva News Tamil,Tamil,8,8,2,11,1,Preliminary
+TT000376,Vishva News Tamil,Tamil,2,2,1,4,1,Preliminary
+TT000377,Vishva News Tamil,Tamil,6,6,0,7,1,Preliminary
+TT000378,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000379,Vishva News Tamil,Tamil,8,8,0,9,1,Preliminary
+TT000380,Vishva News Tamil,Tamil,10,10,0,11,1,Preliminary
+TT000381,Vishva News Tamil,Tamil,4,4,1,6,1,Preliminary
+TT000382,Vishva News Tamil,Tamil,11,11,0,12,1,Preliminary
+TT000383,Vishva News Tamil,Tamil,10,10,0,11,1,Preliminary
+TT000384,Vishva News Tamil,Tamil,9,9,1,11,1,Preliminary
+TT000385,Vishva News Tamil,Tamil,4,4,1,6,1,Preliminary
+TT000386,Vishva News Tamil,Tamil,5,5,0,6,1,Preliminary
+TT000387,Vishva News Tamil,Tamil,9,9,0,10,1,Preliminary
+TT000388,Vishva News Tamil,Tamil,9,9,2,12,1,Preliminary
+TT000389,ABP Tamil,Tamil,2,2,0,3,1,Preliminary
+TT000390,Vishva News Tamil,Tamil,5,5,0,6,1,Preliminary
+TT000391,Vishva News Tamil,Tamil,5,5,1,7,1,Preliminary
+TT000392,Vishva News Tamil,Tamil,7,7,1,9,1,Preliminary
+TT000393,Vishva News Tamil,Tamil,9,9,0,10,1,Preliminary
+TT000394,Vishva News Tamil,Tamil,5,5,0,6,1,Preliminary
+TT000395,Vishva News Tamil,Tamil,4,4,0,5,1,Preliminary
+TT000396,Vishva News Tamil,Tamil,5,5,1,7,1,Preliminary
+TT000397,Vishva News Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000398,Vishva News Tamil,Tamil,5,5,0,6,1,Preliminary
+TT000399,Vishva News Tamil,Tamil,5,5,1,7,1,Preliminary
+TT000400,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000401,Vishva News Tamil,Tamil,5,5,1,7,1,Preliminary
+TT000402,Vishva News Tamil,Tamil,4,4,0,5,1,Preliminary
+TT000403,Vishva News Tamil,Tamil,5,5,0,6,1,Preliminary
+TT000404,Vishva News Tamil,Tamil,4,4,0,5,1,Preliminary
+TT000405,Vishva News Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000406,Vishva News Tamil,Tamil,4,4,0,5,1,Preliminary
+TT000407,Vishva News Tamil,Tamil,5,5,0,6,1,Preliminary
+TT000408,Vishva News Tamil,Tamil,3,3,2,6,1,Preliminary
+TT000409,Vishva News Tamil,Tamil,5,5,0,6,1,Preliminary
+TT000410,Vishva News Tamil,Tamil,3,3,0,4,1,Preliminary
+TT000411,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000412,Vishva News Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000413,Vishva News Tamil,Tamil,8,8,0,9,1,Preliminary
+TT000414,Vishva News Tamil,Tamil,6,6,1,8,1,Preliminary
+TT000415,Vishva News Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000416,Vishva News Tamil,Tamil,7,7,0,8,1,Preliminary
+TT000417,Vishva News Tamil,Tamil,5,5,1,7,1,Preliminary
+TT000418,Vishva News Tamil,Tamil,6,6,0,7,1,Preliminary
+TT000419,Vishva News Tamil,Tamil,6,6,0,7,1,Preliminary
+TT000420,Vishva News Tamil,Tamil,9,9,0,10,1,Preliminary
+TT000421,Vishva News Tamil,Tamil,5,5,0,6,1,Preliminary
+TT000422,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000423,Vishva News Tamil,Tamil,5,5,0,6,1,Preliminary
+TT000424,Vishva News Tamil,Tamil,4,4,0,5,1,Preliminary
+TT000425,Vishva News Tamil,Tamil,6,6,0,7,1,Preliminary
+TT000426,Vishva News Tamil,Tamil,7,7,0,8,1,Preliminary
+TT000427,Vishva News Tamil,Tamil,5,5,0,6,1,Preliminary
+TT000428,Vishva News Tamil,Tamil,9,9,0,10,1,Preliminary
+TT000429,Vishva News Tamil,Tamil,7,7,0,8,1,Preliminary
+TT000430,Vishva News Tamil,Tamil,3,3,0,4,1,Preliminary
+TT000431,Vishva News Tamil,Tamil,4,4,0,5,1,Preliminary
+TT000432,Vishva News Tamil,Tamil,7,7,0,8,1,Preliminary
+TT000433,ABP Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000434,Vishva News Tamil,Tamil,11,11,1,13,1,Preliminary
+TT000435,Vishva News Tamil,Tamil,4,4,0,5,1,Preliminary
+TT000436,Vishva News Tamil,Tamil,4,4,1,6,1,Preliminary
+TT000437,Vishva News Tamil,Tamil,4,4,0,5,1,Preliminary
+TT000438,Vishva News Tamil,Tamil,5,5,2,8,1,Preliminary
+TT000439,Vishva News Tamil,Tamil,3,3,0,4,1,Preliminary
+TT000440,Vishva News Tamil,Tamil,5,5,0,6,1,Preliminary
+TT000441,Vishva News Tamil,Tamil,11,11,0,12,1,Preliminary
+TT000442,Vishva News Tamil,Tamil,5,5,1,7,1,Preliminary
+TT000443,Vishva News Tamil,Tamil,2,2,0,3,1,Preliminary
+TT000444,ABP Tamil,Tamil,5,5,0,6,1,Preliminary
+TT000445,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000446,Vishva News Tamil,Tamil,2,2,2,5,1,Preliminary
+TT000447,Vishva News Tamil,Tamil,8,8,0,9,1,Preliminary
+TT000448,Vishva News Tamil,Tamil,4,4,0,5,1,Preliminary
+TT000449,Vishva News Tamil,Tamil,9,9,0,10,1,Preliminary
+TT000450,Vishva News Tamil,Tamil,5,5,0,6,1,Preliminary
+TT000451,Vishva News Tamil,Tamil,3,3,0,4,1,Preliminary
+TT000452,Vishva News Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000453,Vishva News Tamil,Tamil,8,8,0,9,1,Preliminary
+TT000454,Vishva News Tamil,Tamil,4,4,0,5,1,Preliminary
+TT000455,Vishva News Tamil,Tamil,6,6,0,7,1,Preliminary
+TT000456,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000457,Vishva News Tamil,Tamil,4,4,1,6,1,Preliminary
+TT000458,Vishva News Tamil,Tamil,8,8,0,9,1,Preliminary
+TT000459,Vishva News Tamil,Tamil,5,5,0,6,1,Preliminary
+TT000460,Vishva News Tamil,Tamil,2,2,0,3,1,Preliminary
+TT000461,Vishva News Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000462,Vishva News Tamil,Tamil,7,7,0,8,1,Preliminary
+TT000463,Vishva News Tamil,Tamil,3,3,1,5,1,Preliminary
+TT000464,Vishva News Tamil,Tamil,5,5,0,6,1,Preliminary
+TT000465,Vishva News Tamil,Tamil,8,8,0,9,1,Preliminary
+TT000466,Vishva News Tamil,Tamil,2,2,0,3,1,Preliminary
+TT000467,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000468,Vishva News Tamil,Tamil,7,7,1,9,1,Preliminary
+TT000469,Vishva News Tamil,Tamil,7,7,0,8,1,Preliminary
+TT000470,Vishva News Tamil,Tamil,6,6,0,7,1,Preliminary
+TT000471,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000472,ABP Tamil,Tamil,3,3,0,4,1,Preliminary
+TT000473,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000474,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000475,ABP Tamil,Tamil,3,3,0,4,1,Preliminary
+TT000476,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000477,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000478,ABP Tamil,Tamil,0,0,1,2,1,Preliminary
+TT000479,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000480,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000481,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000482,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000483,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000484,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000485,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000486,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000487,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000488,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000489,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000490,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000491,ABP Tamil,Tamil,4,4,0,5,1,Preliminary
+TT000492,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000493,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000494,ABP Tamil,Tamil,2,2,0,3,1,Preliminary
+TT000495,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000496,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000497,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000498,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000499,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000500,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000501,ABP Tamil,Tamil,11,11,0,12,1,Preliminary
+TT000502,ABP Tamil,Tamil,2,2,0,3,1,Preliminary
+TT000503,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000504,ABP Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000506,Dinamalar Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000507,Dinamalar Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000508,Dinamalar Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000509,Dinamalar Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000510,Dinamalar Tamil,Tamil,1,1,0,2,1,Preliminary
+TT000511,ABP Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000512,Dinamalar Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000513,Dinamalar Tamil,Tamil,0,0,0,1,1,Preliminary
+TT000522,snopes_english_crawl_006_101,English,1,1,4,6,1,Preliminary
+TT000523,snopes_english_crawl_006_101,English,0,0,2,3,1,Preliminary
+TT000524,snopes_english_crawl_006_101,English,0,0,2,3,1,Preliminary
+TT000525,snopes_english_crawl_006_101,English,7,7,7,15,1,Preliminary
+TT000526,snopes_english_crawl_006_101,English,2,2,2,5,1,Preliminary
+TT000527,snopes_english_crawl_006_101,English,3,3,0,4,1,Preliminary
+TT000528,snopes_english_crawl_006_101,English,0,0,2,3,1,Preliminary
+TT000529,snopes_english_crawl_006_101,English,1,1,1,3,1,Preliminary
+TT000530,snopes_english_crawl_006_101,English,2,2,3,6,1,Preliminary
+TT000531,snopes_english_crawl_006_101,English,2,2,2,5,1,Preliminary
+TT000532,snopes_english_crawl_006_101,English,1,1,6,8,1,Preliminary
+TT000533,snopes_english_crawl_006_101,English,2,2,1,4,1,Preliminary
+TT000534,snopes_english_crawl_006_101,English,0,0,14,15,1,Preliminary
+TT000535,snopes_english_crawl_006_101,English,7,7,5,13,1,Preliminary
+TT000536,snopes_english_crawl_006_101,English,3,3,2,6,1,Preliminary
+TT000537,snopes_english_crawl_006_101,English,2,2,1,4,1,Preliminary
+TT000538,snopes_english_crawl_006_101,English,0,0,0,1,1,Preliminary
+TT000539,snopes_english_crawl_006_101,English,5,5,5,11,1,Preliminary
+TT000540,snopes_english_crawl_006_101,English,5,5,2,8,1,Preliminary
+TT000541,snopes_english_crawl_006_101,English,1,1,0,2,1,Preliminary
+TT000542,snopes_english_crawl_006_101,English,4,4,4,9,1,Preliminary
+TT000543,snopes_english_crawl_006_101,English,0,0,5,6,1,Preliminary
+TT000544,snopes_english_crawl_006_101,English,0,0,1,2,1,Preliminary
+TT000545,snopes_english_crawl_006_101,English,0,0,4,5,1,Preliminary
+TT000546,snopes_english_crawl_006_101,English,1,1,4,6,1,Preliminary
+TT000547,snopes_english_crawl_006_101,English,1,1,1,3,1,Preliminary
+TT000548,snopes_english_crawl_006_101,English,0,0,3,4,1,Preliminary
+TT000549,snopes_english_crawl_006_101,English,3,3,3,7,1,Preliminary
+TT000550,snopes_english_crawl_006_101,English,2,2,10,13,1,Preliminary
+TT000551,snopes_english_crawl_006_101,English,0,0,2,3,1,Preliminary
+TT000552,snopes_english_crawl_006_101,English,0,0,5,6,1,Preliminary
+TT000553,snopes_english_crawl_006_101,English,1,1,2,4,1,Preliminary
+TT000554,snopes_english_crawl_006_101,English,0,0,4,5,1,Preliminary
+TT000555,snopes_english_crawl_006_101,English,1,1,4,6,1,Preliminary
+TT000556,snopes_english_crawl_006_101,English,4,4,2,7,1,Preliminary
+TT000557,snopes_english_crawl_006_101,English,2,2,8,11,1,Preliminary
+TT000558,snopes_english_crawl_006_101,English,2,2,4,7,1,Preliminary
+TT000559,snopes_english_crawl_006_101,English,0,0,2,3,1,Preliminary
+TT000560,snopes_english_crawl_006_101,English,0,0,3,4,1,Preliminary
+TT000561,snopes_english_crawl_006_101,English,4,4,1,6,1,Preliminary
+TT000562,snopes_english_crawl_006_101,English,2,2,4,7,1,Preliminary
+TT000563,snopes_english_crawl_006_101,English,2,2,0,3,1,Preliminary
+TT000564,snopes_english_crawl_006_101,English,0,0,6,7,1,Preliminary
+TT000565,snopes_english_crawl_006_101,English,1,1,5,7,1,Preliminary
+TT000566,snopes_english_crawl_006_101,English,9,9,3,13,1,Preliminary
+TT000567,snopes_english_crawl_006_101,English,0,0,8,9,1,Preliminary
+TT000568,snopes_english_crawl_006_101,English,3,3,2,6,1,Preliminary
+TT000569,snopes_english_crawl_006_101,English,1,1,6,8,1,Preliminary
+TT000570,snopes_english_crawl_006_101,English,1,1,4,6,1,Preliminary
+TT000571,snopes_english_crawl_006_101,English,5,5,3,9,1,Preliminary
+TT000572,snopes_english_crawl_006_101,English,0,0,3,4,1,Preliminary
+TT000573,snopes_english_crawl_006_101,English,2,2,5,8,1,Preliminary
+TT000574,snopes_english_crawl_006_101,English,2,2,1,4,1,Preliminary
+TT000575,snopes_english_crawl_006_101,English,8,8,5,14,1,Preliminary
+TT000576,snopes_english_crawl_006_101,English,0,0,0,1,1,Preliminary
+TT000577,snopes_english_crawl_006_101,English,2,2,0,3,1,Preliminary
+TT000578,snopes_english_crawl_006_101,English,3,3,2,6,1,Preliminary
+TT000579,snopes_english_crawl_006_101,English,0,0,1,2,1,Preliminary
+TT000580,snopes_english_crawl_006_101,English,1,1,3,5,1,Preliminary
+TT000581,snopes_english_crawl_006_101,English,9,9,4,14,1,Preliminary
+TT000582,snopes_english_crawl_006_101,English,0,0,1,2,1,Preliminary
+TT000583,snopes_english_crawl_006_101,English,3,3,0,4,1,Preliminary
+TT000584,snopes_english_crawl_006_101,English,0,0,7,8,1,Preliminary
+TT000585,snopes_english_crawl_006_101,English,1,1,3,5,1,Preliminary
+TT000586,snopes_english_crawl_006_101,English,7,7,0,8,1,Preliminary
+TT000587,snopes_english_crawl_006_101,English,4,4,4,9,1,Preliminary
+TT000588,snopes_english_crawl_006_101,English,1,1,5,7,1,Preliminary
+TT000589,snopes_english_crawl_006_101,English,1,1,0,2,1,Preliminary
+TT000590,snopes_english_crawl_006_101,English,1,1,1,3,1,Preliminary
+TT000591,snopes_english_crawl_006_101,English,1,1,0,2,1,Preliminary
+TT000592,snopes_english_crawl_006_101,English,0,0,5,6,1,Preliminary
+TT000593,snopes_english_crawl_006_101,English,1,1,1,3,1,Preliminary
+TT000594,snopes_english_crawl_006_101,English,0,0,5,6,1,Preliminary
+TT000595,snopes_english_crawl_006_101,English,0,0,0,1,1,Preliminary
+TT000596,snopes_english_crawl_006_101,English,1,1,1,3,1,Preliminary
+TT000597,snopes_english_crawl_006_101,English,3,3,2,6,1,Preliminary
+TT000598,snopes_english_crawl_006_101,English,12,12,5,18,1,Preliminary
+TT000599,snopes_english_crawl_006_101,English,5,5,3,9,1,Preliminary
+TT000600,snopes_english_crawl_006_101,English,0,0,0,1,1,Preliminary
+TT000601,snopes_english_crawl_006_101,English,3,3,3,7,1,Preliminary
+TT000602,snopes_english_crawl_006_101,English,0,0,2,3,1,Preliminary
+TT000603,snopes_english_crawl_006_101,English,0,0,0,1,1,Preliminary
+TT000604,snopes_english_crawl_006_101,English,3,3,3,7,1,Preliminary
+TT000605,snopes_english_crawl_006_101,English,6,6,3,10,1,Preliminary
+TT000606,snopes_english_crawl_006_101,English,2,2,0,3,1,Preliminary
+TT000607,snopes_english_crawl_006_101,English,2,2,5,8,1,Preliminary
+TT000608,snopes_english_crawl_006_101,English,1,1,3,5,1,Preliminary
+TT000609,snopes_english_crawl_006_101,English,5,5,6,12,1,Preliminary
+TT000610,snopes_english_crawl_006_101,English,5,5,1,7,1,Preliminary
+TT000611,snopes_english_crawl_006_101,English,1,1,2,4,1,Preliminary
+TT000612,snopes_english_crawl_006_101,English,4,4,6,11,1,Preliminary
+TT000613,snopes_english_crawl_006_101,English,5,5,0,6,1,Preliminary
+TT000614,snopes_english_crawl_006_101,English,1,1,0,2,1,Preliminary
+TT000615,snopes_english_crawl_006_101,English,2,2,2,5,1,Preliminary
+TT000616,snopes_english_crawl_006_101,English,3,3,2,6,1,Preliminary
+TT000617,snopes_english_crawl_006_101,English,1,1,2,4,1,Preliminary
+TT000618,snopes_english_crawl_006_101,English,1,1,2,4,1,Preliminary
+TT000619,snopes_english_crawl_006_101,English,3,3,0,4,1,Preliminary
+TT000620,snopes_english_crawl_006_101,English,5,5,7,13,1,Preliminary
+TT000621,snopes_english_crawl_006_101,English,1,1,2,4,1,Preliminary
+TT000623,politifact_english_crawl_005_100,English,3,3,51,55,1,Preliminary
+TT000624,politifact_english_crawl_005_100,English,0,0,47,48,1,Preliminary
+TT000625,politifact_english_crawl_005_100,English,1,1,46,48,1,Preliminary
+TT000626,politifact_english_crawl_005_100,English,1,1,36,38,1,Preliminary
+TT000627,politifact_english_crawl_005_100,English,3,3,49,53,1,Preliminary
+TT000628,politifact_english_crawl_005_100,English,2,2,50,53,1,Preliminary
+TT000629,politifact_english_crawl_005_100,English,2,2,51,54,1,Preliminary
+TT000630,politifact_english_crawl_005_100,English,3,3,43,47,1,Preliminary
+TT000631,politifact_english_crawl_005_100,English,2,2,51,54,1,Preliminary
+TT000632,politifact_english_crawl_005_100,English,3,3,57,61,1,Preliminary
+TT000633,politifact_english_crawl_005_100,English,1,1,49,51,1,Preliminary
+TT000634,politifact_english_crawl_005_100,English,2,2,47,50,1,Preliminary
+TT000635,politifact_english_crawl_005_100,English,2,2,54,57,1,Preliminary
+TT000636,politifact_english_crawl_005_100,English,2,2,54,57,1,Preliminary
+TT000637,politifact_english_crawl_005_100,English,6,6,55,62,1,Preliminary
+TT000638,politifact_english_crawl_005_100,English,0,0,48,49,1,Preliminary
+TT000639,politifact_english_crawl_005_100,English,0,0,51,52,1,Preliminary
+TT000640,politifact_english_crawl_005_100,English,2,2,46,49,1,Preliminary
+TT000641,politifact_english_crawl_005_100,English,2,2,42,45,1,Preliminary
+TT000642,politifact_english_crawl_005_100,English,2,2,49,52,1,Preliminary
+TT000643,politifact_english_crawl_005_100,English,1,1,48,50,1,Preliminary
+TT000644,politifact_english_crawl_005_100,English,1,1,52,54,1,Preliminary
+TT000645,politifact_english_crawl_005_100,English,3,3,46,50,1,Preliminary
+TT000646,politifact_english_crawl_005_100,English,4,4,51,56,1,Preliminary
+TT000647,politifact_english_crawl_005_100,English,2,2,55,58,1,Preliminary
+TT000648,politifact_english_crawl_005_100,English,0,0,53,54,1,Preliminary
+TT000649,politifact_english_crawl_005_100,English,5,5,60,66,1,Preliminary
+TT000650,politifact_english_crawl_005_100,English,1,1,38,40,1,Preliminary
+TT000651,politifact_english_crawl_005_100,English,1,1,52,54,1,Preliminary
+TT000652,politifact_english_crawl_005_100,English,0,0,56,57,1,Preliminary
+TT000653,politifact_english_crawl_005_100,English,5,5,37,43,1,Preliminary
+TT000654,politifact_english_crawl_005_100,English,3,3,51,55,1,Preliminary
+TT000655,politifact_english_crawl_005_100,English,0,0,55,56,1,Preliminary
+TT000656,politifact_english_crawl_005_100,English,3,3,45,49,1,Preliminary
+TT000657,politifact_english_crawl_005_100,English,2,2,33,36,1,Preliminary
+TT000658,politifact_english_crawl_005_100,English,2,2,53,56,1,Preliminary
+TT000659,politifact_english_crawl_005_100,English,4,4,53,58,1,Preliminary
+TT000660,politifact_english_crawl_005_100,English,0,0,43,44,1,Preliminary
+TT000661,politifact_english_crawl_005_100,English,4,4,51,56,1,Preliminary
+TT000662,politifact_english_crawl_005_100,English,1,1,51,53,1,Preliminary
+TT000663,politifact_english_crawl_005_100,English,1,1,53,55,1,Preliminary
+TT000664,politifact_english_crawl_005_100,English,5,5,47,53,1,Preliminary
+TT000665,politifact_english_crawl_005_100,English,3,3,62,66,1,Preliminary
+TT000666,politifact_english_crawl_005_100,English,3,3,49,53,1,Preliminary
+TT000667,politifact_english_crawl_005_100,English,6,6,45,52,1,Preliminary
+TT000668,politifact_english_crawl_005_100,English,3,3,44,48,1,Preliminary
+TT000669,politifact_english_crawl_005_100,English,3,3,56,60,1,Preliminary
+TT000670,politifact_english_crawl_005_100,English,2,2,40,43,1,Preliminary
+TT000671,politifact_english_crawl_005_100,English,1,1,63,65,1,Preliminary
+TT000672,politifact_english_crawl_005_100,English,4,4,51,56,1,Preliminary
+TT000673,politifact_english_crawl_005_100,English,7,7,61,69,1,Preliminary
+TT000674,politifact_english_crawl_005_100,English,0,0,44,45,1,Preliminary
+TT000675,politifact_english_crawl_005_100,English,3,3,50,54,1,Preliminary
+TT000676,politifact_english_crawl_005_100,English,6,6,55,62,1,Preliminary
+TT000677,politifact_english_crawl_005_100,English,4,4,59,64,1,Preliminary
+TT000678,politifact_english_crawl_005_100,English,2,2,55,58,1,Preliminary
+TT000679,politifact_english_crawl_005_100,English,0,0,57,58,1,Preliminary
+TT000680,politifact_english_crawl_005_100,English,0,0,60,61,1,Preliminary
+TT000681,politifact_english_crawl_005_100,English,5,5,36,42,1,Preliminary
+TT000682,politifact_english_crawl_005_100,English,2,2,66,69,1,Preliminary
+TT000683,politifact_english_crawl_005_100,English,1,1,40,42,1,Preliminary
+TT000684,politifact_english_crawl_005_100,English,2,2,51,54,1,Preliminary
+TT000685,politifact_english_crawl_005_100,English,0,0,47,48,1,Preliminary
+TT000686,politifact_english_crawl_005_100,English,3,3,55,59,1,Preliminary
+TT000687,politifact_english_crawl_005_100,English,1,1,38,40,1,Preliminary
+TT000688,politifact_english_crawl_005_100,English,3,3,56,60,1,Preliminary
+TT000689,politifact_english_crawl_005_100,English,2,2,68,71,1,Preliminary
+TT000690,politifact_english_crawl_005_100,English,4,4,45,50,1,Preliminary
+TT000691,politifact_english_crawl_005_100,English,2,2,45,48,1,Preliminary
+TT000692,politifact_english_crawl_005_100,English,2,2,48,51,1,Preliminary
+TT000693,politifact_english_crawl_005_100,English,2,2,51,54,1,Preliminary
+TT000694,politifact_english_crawl_005_100,English,0,0,57,58,1,Preliminary
+TT000695,politifact_english_crawl_005_100,English,3,3,53,57,1,Preliminary
+TT000696,politifact_english_crawl_005_100,English,1,1,52,54,1,Preliminary
+TT000697,politifact_english_crawl_005_100,English,1,1,50,52,1,Preliminary
+TT000698,politifact_english_crawl_005_100,English,2,2,55,58,1,Preliminary
+TT000699,politifact_english_crawl_005_100,English,2,2,53,56,1,Preliminary
+TT000700,politifact_english_crawl_005_100,English,1,1,43,45,1,Preliminary
+TT000701,politifact_english_crawl_005_100,English,3,3,47,51,1,Preliminary
+TT000702,politifact_english_crawl_005_100,English,0,0,45,46,1,Preliminary
+TT000703,politifact_english_crawl_005_100,English,1,1,49,51,1,Preliminary
+TT000704,politifact_english_crawl_005_100,English,3,3,49,53,1,Preliminary
+TT000705,politifact_english_crawl_005_100,English,4,4,56,61,1,Preliminary
+TT000706,politifact_english_crawl_005_100,English,0,0,50,51,1,Preliminary
+TT000707,politifact_english_crawl_005_100,English,2,2,49,52,1,Preliminary
+TT000708,politifact_english_crawl_005_100,English,0,0,71,72,1,Preliminary
+TT000709,politifact_english_crawl_005_100,English,0,0,47,48,1,Preliminary
+TT000719,Digit Eye_english_crawl_001_96,English,4,4,2,7,1,Preliminary
+TT000720,Digit Eye_english_crawl_001_96,English,0,0,0,1,1,Preliminary
+TT000722,Digit Eye_english_crawl_001_96,English,0,0,0,1,1,Preliminary
+TT000723,Digit Eye_english_crawl_001_96,English,0,0,0,1,1,Preliminary
+TT000724,thenewsminutue_english_crawl_002_100,English,13,13,3,17,1,Preliminary
+TT000725,thenewsminutue_english_crawl_002_100,English,8,8,3,12,1,Preliminary
+TT000726,thenewsminutue_english_crawl_002_100,English,8,8,0,9,1,Preliminary
+TT000727,thenewsminutue_english_crawl_002_100,English,16,16,1,18,1,Preliminary
+TT000728,thenewsminutue_english_crawl_002_100,English,6,6,0,7,1,Preliminary
+TT000729,thenewsminutue_english_crawl_002_100,English,22,22,9,32,1,Preliminary
+TT000730,thenewsminutue_english_crawl_002_100,English,1,1,9,11,1,Preliminary
+TT000731,thenewsminutue_english_crawl_002_100,English,4,4,10,15,1,Preliminary
+TT000732,thenewsminutue_english_crawl_002_100,English,15,15,0,16,1,Preliminary
+TT000733,thenewsminutue_english_crawl_002_100,English,2,2,1,4,1,Preliminary
+TT000734,thenewsminutue_english_crawl_002_100,English,4,4,0,5,1,Preliminary
+TT000735,thenewsminutue_english_crawl_002_100,English,0,0,1,2,1,Preliminary
+TT000736,thenewsminutue_english_crawl_002_100,English,1,1,9,11,1,Preliminary
+TT000737,thenewsminutue_english_crawl_002_100,English,4,4,0,5,1,Preliminary
+TT000738,thenewsminutue_english_crawl_002_100,English,0,0,3,4,1,Preliminary
+TT000739,thenewsminutue_english_crawl_002_100,English,2,2,5,8,1,Preliminary
+TT000740,thenewsminutue_english_crawl_002_100,English,0,0,0,1,1,Preliminary
+TT000741,thenewsminutue_english_crawl_002_100,English,0,0,0,1,1,Preliminary
+TT000743,thenewsminutue_english_crawl_002_100,English,0,0,0,1,1,Preliminary
+TT000744,thenewsminutue_english_crawl_002_100,English,1,1,0,2,1,Preliminary
+TT000745,thenewsminutue_english_crawl_002_100,English,5,5,0,6,1,Preliminary
+TT000746,thenewsminutue_english_crawl_002_100,English,0,0,0,1,1,Preliminary
+TT000747,thenewsminutue_english_crawl_002_100,English,0,0,0,1,1,Preliminary
+TT000748,thenewsminutue_english_crawl_002_100,English,10,10,1,12,1,Preliminary
+TT000749,thenewsminutue_english_crawl_002_100,English,2,2,2,5,1,Preliminary
+TT000750,thenewsminutue_english_crawl_002_100,English,1,1,0,2,1,Preliminary
+TT000751,thenewsminutue_english_crawl_002_100,English,0,0,0,1,1,Preliminary
+TT000752,thenewsminutue_english_crawl_002_100,English,0,0,0,1,1,Preliminary
+TT000753,thenewsminutue_english_crawl_002_100,English,1,1,0,2,1,Preliminary
+TT000754,thenewsminutue_english_crawl_002_100,English,1,1,3,5,1,Preliminary
+TT000755,thenewsminutue_english_crawl_002_100,English,0,0,4,5,1,Preliminary
+TT000756,thenewsminutue_english_crawl_002_100,English,0,0,4,5,1,Preliminary
+TT000757,thenewsminutue_english_crawl_002_100,English,0,0,0,1,1,Preliminary
+TT000758,thenewsminutue_english_crawl_002_100,English,6,6,2,9,1,Preliminary
+TT000759,thenewsminutue_english_crawl_002_100,English,0,0,0,1,1,Preliminary
+TT000760,thenewsminutue_english_crawl_002_100,English,2,2,0,3,1,Preliminary
+TT000761,thenewsminutue_english_crawl_002_100,English,2,2,1,4,1,Preliminary
+TT000762,thenewsminutue_english_crawl_002_100,English,0,0,1,2,1,Preliminary
+TT000763,thenewsminutue_english_crawl_002_100,English,2,2,0,3,1,Preliminary
+TT000764,thenewsminutue_english_crawl_002_100,English,0,0,9,10,1,Preliminary
+TT000765,thenewsminutue_english_crawl_002_100,English,0,0,0,1,1,Preliminary
+TT000766,thenewsminutue_english_crawl_002_100,English,0,0,1,2,1,Preliminary
+TT000767,thenewsminutue_english_crawl_002_100,English,1,1,0,2,1,Preliminary
+TT000768,thenewsminutue_english_crawl_002_100,English,3,3,0,4,1,Preliminary
+TT000769,thenewsminutue_english_crawl_002_100,English,0,0,1,2,1,Preliminary
+TT000770,thenewsminutue_english_crawl_002_100,English,0,0,0,1,1,Preliminary
+TT000771,thenewsminutue_english_crawl_002_100,English,4,4,1,6,1,Preliminary
+TT000772,thenewsminutue_english_crawl_002_100,English,0,0,0,1,1,Preliminary
+TT000773,thenewsminutue_english_crawl_002_100,English,1,1,1,3,1,Preliminary
+TT000774,thenewsminutue_english_crawl_002_100,English,0,0,0,1,1,Preliminary
+TT000775,thenewsminutue_english_crawl_002_100,English,0,0,0,1,1,Preliminary
+TT000776,thenewsminutue_english_crawl_002_100,English,3,3,4,8,1,Preliminary
+TT000777,thenewsminutue_english_crawl_002_100,English,4,4,1,6,1,Preliminary
+TT000778,thenewsminutue_english_crawl_002_100,English,15,15,9,25,1,Preliminary
+TT000779,thenewsminutue_english_crawl_002_100,English,3,3,0,4,1,Preliminary
+TT000780,thenewsminutue_english_crawl_002_100,English,2,2,0,3,1,Preliminary
+TT000781,thenewsminutue_english_crawl_002_100,English,0,0,0,1,1,Preliminary
+TT000782,thenewsminutue_english_crawl_002_100,English,0,0,3,4,1,Preliminary
+TT000783,thenewsminutue_english_crawl_002_100,English,0,0,3,4,1,Preliminary
+TT000784,thenewsminutue_english_crawl_002_100,English,0,0,2,3,1,Preliminary
+TT000785,fullfact_education_english_crawl_004_71,English,4,4,1,6,1,Preliminary
+TT000786,fullfact_education_english_crawl_004_71,English,0,0,1,2,1,Preliminary
+TT000787,fullfact_education_english_crawl_004_71,English,0,0,2,3,1,Preliminary
+TT000788,fullfact_education_english_crawl_004_71,English,1,1,2,4,1,Preliminary
+TT000789,fullfact_education_english_crawl_004_71,English,0,0,3,4,1,Preliminary
+TT000790,fullfact_education_english_crawl_004_71,English,0,0,2,3,1,Preliminary
+TT000791,fullfact_education_english_crawl_004_71,English,0,0,2,3,1,Preliminary
+TT000792,fullfact_education_english_crawl_004_71,English,0,0,2,3,1,Preliminary
+TT000793,fullfact_education_english_crawl_004_71,English,1,1,2,4,1,Preliminary
+TT000794,fullfact_education_english_crawl_004_71,English,1,1,3,5,1,Preliminary
+TT000795,fullfact_education_english_crawl_004_71,English,3,3,5,9,1,Preliminary
+TT000796,fullfact_education_english_crawl_004_71,English,1,1,3,5,1,Preliminary
+TT000797,fullfact_education_english_crawl_004_71,English,4,4,3,8,1,Preliminary
+TT000798,fullfact_education_english_crawl_004_71,English,0,0,1,2,1,Preliminary
+TT000799,fullfact_education_english_crawl_004_71,English,0,0,3,4,1,Preliminary
+TT000800,fullfact_education_english_crawl_004_71,English,3,3,1,5,1,Preliminary
+TT000801,fullfact_education_english_crawl_004_71,English,2,2,1,4,1,Preliminary
+TT000802,fullfact_education_english_crawl_004_71,English,0,0,2,3,1,Preliminary
+TT000803,fullfact_education_english_crawl_004_71,English,0,0,2,3,1,Preliminary
+TT000804,fullfact_education_english_crawl_004_71,English,1,1,1,3,1,Preliminary
+TT000805,fullfact_education_english_crawl_004_71,English,1,1,1,3,1,Preliminary
+TT000806,fullfact_education_english_crawl_004_71,English,2,2,2,5,1,Preliminary
+TT000807,fullfact_education_english_crawl_004_71,English,4,4,3,8,1,Preliminary
+TT000808,fullfact_education_english_crawl_004_71,English,0,0,2,3,1,Preliminary
+TT000809,fullfact_education_english_crawl_004_71,English,2,2,2,5,1,Preliminary
+TT000810,fullfact_education_english_crawl_004_71,English,3,3,2,6,1,Preliminary
+TT000811,fullfact_education_english_crawl_004_71,English,1,1,2,4,1,Preliminary
+TT000812,fullfact_education_english_crawl_004_71,English,0,0,1,2,1,Preliminary
+TT000813,fullfact_education_english_crawl_004_71,English,2,2,2,5,1,Preliminary
+TT000814,fullfact_education_english_crawl_004_71,English,0,0,1,2,1,Preliminary
+TT000815,fullfact_education_english_crawl_004_71,English,0,0,1,2,1,Preliminary
+TT000816,fullfact_education_english_crawl_004_71,English,1,1,2,4,1,Preliminary
+TT000817,fullfact_education_english_crawl_004_71,English,0,0,1,2,1,Preliminary
+TT000818,fullfact_education_english_crawl_004_71,English,0,0,1,2,1,Preliminary
+TT000819,fullfact_education_english_crawl_004_71,English,1,1,3,5,1,Preliminary
+TT000820,fullfact_education_english_crawl_004_71,English,0,0,1,2,1,Preliminary
+TT000821,fullfact_education_english_crawl_004_71,English,1,1,1,3,1,Preliminary
+TT000822,fullfact_education_english_crawl_004_71,English,1,1,3,5,1,Preliminary
+TT000823,fullfact_education_english_crawl_004_71,English,1,1,1,3,1,Preliminary
+TT000824,fullfact_education_english_crawl_004_71,English,0,0,2,3,1,Preliminary
+TT000825,fullfact_education_english_crawl_004_71,English,1,1,3,5,1,Preliminary
+TT000826,fullfact_education_english_crawl_004_71,English,3,3,1,5,1,Preliminary
+TT000827,fullfact_education_english_crawl_004_71,English,0,0,1,2,1,Preliminary
+TT000828,fullfact_education_english_crawl_004_71,English,1,1,2,4,1,Preliminary
+TT000829,fullfact_education_english_crawl_004_71,English,0,0,1,2,1,Preliminary
+TT000830,fullfact_education_english_crawl_004_71,English,1,1,2,4,1,Preliminary
+TT000831,fullfact_education_english_crawl_004_71,English,1,1,1,3,1,Preliminary
+TT000832,fullfact_education_english_crawl_004_71,English,0,0,2,3,1,Preliminary
+TT000833,fullfact_education_english_crawl_004_71,English,1,1,2,4,1,Preliminary
+TT000834,fullfact_education_english_crawl_004_71,English,1,1,2,4,1,Preliminary
+TT000835,fullfact_education_english_crawl_004_71,English,0,0,2,3,1,Preliminary
+TT000836,fullfact_education_english_crawl_004_71,English,1,1,1,3,1,Preliminary
+TT000837,fullfact_education_english_crawl_004_71,English,3,3,1,5,1,Preliminary
+TT000838,fullfact_education_english_crawl_004_71,English,1,1,3,5,1,Preliminary
+TT000839,fullfact_education_english_crawl_004_71,English,2,2,2,5,1,Preliminary
+TT000840,fullfact_education_english_crawl_004_71,English,4,4,2,7,1,Preliminary
+TT000841,fullfact_education_english_crawl_004_71,English,1,1,2,4,1,Preliminary
+TT000842,fullfact_education_english_crawl_004_71,English,0,0,1,2,1,Preliminary
+TT000843,fullfact_education_english_crawl_004_71,English,0,0,2,3,1,Preliminary
+TT000844,fullfact_education_english_crawl_004_71,English,0,0,2,3,1,Preliminary
+TT000845,fullfact_education_english_crawl_004_71,English,1,1,1,3,1,Preliminary
+TT000846,fullfact_education_english_crawl_004_71,English,1,1,2,4,1,Preliminary
+TT000847,fullfact_education_english_crawl_004_71,English,0,0,1,2,1,Preliminary
+TT000848,fullfact_education_english_crawl_004_71,English,2,2,1,4,1,Preliminary
+TT000849,fullfact_education_english_crawl_004_71,English,1,1,2,4,1,Preliminary
+TT000850,fullfact_education_english_crawl_004_71,English,0,0,2,3,1,Preliminary
+TT000851,fullfact_education_english_crawl_004_71,English,0,0,2,3,1,Preliminary
+TT000852,fullfact_education_english_crawl_004_71,English,1,1,2,4,1,Preliminary
+TT000853,fullfact_education_english_crawl_004_71,English,0,0,2,3,1,Preliminary
+TT000854,fullfact_education_english_crawl_004_71,English,0,0,3,4,1,Preliminary
