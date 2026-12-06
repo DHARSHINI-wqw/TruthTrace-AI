@@ -14,7 +14,7 @@ from datetime import datetime
 # ==========================================================
 
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / "models" / "truthtrace_tfidf_logistic.pkl"
+MODEL_PATH = BASE_DIR / "truthtrace_tfidf_logistic.pkl"
 ENV_PATH = BASE_DIR / ".env"
 
 st.set_page_config(
